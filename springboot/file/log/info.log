@@ -1,0 +1,68 @@
+2026-12-11 14:37:34.902 [main] INFO  c.f.s.SpringbootApplication - [logStarting,53] - Starting SpringbootApplication v0.0.1-SNAPSHOT using Java 21.0.10 with PID 26144 (E:\workSpace\wms\springboot\target\springboot-0.0.1-SNAPSHOT.jar started by lenovo in E:\workSpace\wms\springboot)
+2026-12-11 14:37:34.907 [main] INFO  c.f.s.SpringbootApplication - [logStartupProfileInfo,652] - No active profile set, falling back to 1 default profile: "default"
+2026-12-11 14:37:36.182 [main] INFO  o.s.b.w.e.t.TomcatWebServer - [initialize,111] - Tomcat initialized with port 18080 (http)
+2026-12-11 14:37:36.204 [main] INFO  o.a.c.h.Http11NioProtocol - [log,168] - Initializing ProtocolHandler ["http-nio-18080"]
+2026-12-11 14:37:36.208 [main] INFO  o.a.c.c.StandardService - [log,168] - Starting service [Tomcat]
+2026-12-11 14:37:36.211 [main] INFO  o.a.c.c.StandardEngine - [log,168] - Starting Servlet engine: [Apache Tomcat/10.1.55]
+2026-12-11 14:37:36.254 [main] INFO  o.a.c.c.C.[.[.[/] - [log,168] - Initializing Spring embedded WebApplicationContext
+2026-12-11 14:37:36.256 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - [prepareWebApplicationContext,301] - Root WebApplicationContext: initialization completed in 1314 ms
+2026-12-11 14:37:36.553 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - [dataSource,68] - Init DruidDataSource
+2026-12-11 14:37:36.754 [main] INFO  c.a.d.p.DruidDataSource - [init,865] - {dataSource-1} inited
+2026-12-11 14:37:38.652 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - [configure,110] - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-12-11 14:37:40.100 [main] INFO  o.a.c.h.Http11NioProtocol - [log,168] - Starting ProtocolHandler ["http-nio-18080"]
+2026-12-11 14:37:40.167 [main] INFO  o.s.b.w.e.t.TomcatWebServer - [start,243] - Tomcat started on port 18080 (http) with context path '/'
+2026-12-11 14:37:40.194 [main] INFO  c.f.s.SpringbootApplication - [logStarted,59] - Started SpringbootApplication in 5.705 seconds (process running for 6.28)
+2026-12-11 14:38:01.157 [http-nio-18080-exec-1] INFO  o.a.c.c.C.[.[.[/] - [log,168] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-11 14:38:01.157 [http-nio-18080-exec-1] INFO  o.s.w.s.DispatcherServlet - [initServletBean,532] - Initializing Servlet 'dispatcherServlet'
+2026-12-11 14:38:01.158 [http-nio-18080-exec-1] INFO  o.s.w.s.DispatcherServlet - [initServletBean,554] - Completed initialization in 0 ms
+2026-12-11 18:28:55.752 [main] INFO  c.f.s.SpringbootApplication - [logStarting,53] - Starting SpringbootApplication v0.0.1-SNAPSHOT using Java 21.0.10 with PID 26484 (E:\workSpace\wms\springboot\target\springboot-0.0.1-SNAPSHOT.jar started by lenovo in E:\workSpace\wms\springboot)
+2026-12-11 18:28:55.755 [main] INFO  c.f.s.SpringbootApplication - [logStartupProfileInfo,652] - No active profile set, falling back to 1 default profile: "default"
+2026-12-11 18:28:57.110 [main] INFO  o.s.b.w.e.t.TomcatWebServer - [initialize,111] - Tomcat initialized with port 18080 (http)
+2026-12-11 18:28:57.135 [main] INFO  o.a.c.h.Http11NioProtocol - [log,168] - Initializing ProtocolHandler ["http-nio-18080"]
+2026-12-11 18:28:57.140 [main] INFO  o.a.c.c.StandardService - [log,168] - Starting service [Tomcat]
+2026-12-11 18:28:57.142 [main] INFO  o.a.c.c.StandardEngine - [log,168] - Starting Servlet engine: [Apache Tomcat/10.1.55]
+2026-12-11 18:28:57.179 [main] INFO  o.a.c.c.C.[.[.[/] - [log,168] - Initializing Spring embedded WebApplicationContext
+2026-12-11 18:28:57.180 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - [prepareWebApplicationContext,301] - Root WebApplicationContext: initialization completed in 1388 ms
+2026-12-11 18:28:57.455 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - [dataSource,68] - Init DruidDataSource
+2026-12-11 18:28:57.641 [main] INFO  c.a.d.p.DruidDataSource - [init,865] - {dataSource-1} inited
+2026-12-11 18:28:58.446 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - [configure,110] - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-12-11 18:28:59.109 [main] INFO  o.a.c.h.Http11NioProtocol - [log,168] - Starting ProtocolHandler ["http-nio-18080"]
+2026-12-11 18:28:59.137 [main] INFO  o.s.b.w.e.t.TomcatWebServer - [start,243] - Tomcat started on port 18080 (http) with context path '/'
+2026-12-11 18:28:59.144 [main] INFO  c.f.s.SpringbootApplication - [logStarted,59] - Started SpringbootApplication in 3.774 seconds (process running for 4.358)
+2026-12-11 18:29:20.696 [http-nio-18080-exec-1] INFO  o.a.c.c.C.[.[.[/] - [log,168] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-11 18:29:20.696 [http-nio-18080-exec-1] INFO  o.s.w.s.DispatcherServlet - [initServletBean,532] - Initializing Servlet 'dispatcherServlet'
+2026-12-11 18:29:20.697 [http-nio-18080-exec-1] INFO  o.s.w.s.DispatcherServlet - [initServletBean,554] - Completed initialization in 1 ms
+2026-12-11 18:29:46.306 [main] INFO  c.f.s.SpringbootApplication - [logStarting,53] - Starting SpringbootApplication v0.0.1-SNAPSHOT using Java 21.0.10 with PID 15320 (E:\workSpace\wms\springboot\target\springboot-0.0.1-SNAPSHOT.jar started by lenovo in E:\workSpace\wms\springboot)
+2026-12-11 18:29:46.308 [main] INFO  c.f.s.SpringbootApplication - [logStartupProfileInfo,652] - No active profile set, falling back to 1 default profile: "default"
+2026-12-11 18:29:47.569 [main] INFO  o.s.b.w.e.t.TomcatWebServer - [initialize,111] - Tomcat initialized with port 18080 (http)
+2026-12-11 18:29:47.590 [main] INFO  o.a.c.h.Http11NioProtocol - [log,168] - Initializing ProtocolHandler ["http-nio-18080"]
+2026-12-11 18:29:47.594 [main] INFO  o.a.c.c.StandardService - [log,168] - Starting service [Tomcat]
+2026-12-11 18:29:47.595 [main] INFO  o.a.c.c.StandardEngine - [log,168] - Starting Servlet engine: [Apache Tomcat/10.1.55]
+2026-12-11 18:29:47.639 [main] INFO  o.a.c.c.C.[.[.[/] - [log,168] - Initializing Spring embedded WebApplicationContext
+2026-12-11 18:29:47.640 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - [prepareWebApplicationContext,301] - Root WebApplicationContext: initialization completed in 1295 ms
+2026-12-11 18:29:47.857 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - [dataSource,68] - Init DruidDataSource
+2026-12-11 18:29:48.046 [main] INFO  c.a.d.p.DruidDataSource - [init,865] - {dataSource-1} inited
+2026-12-11 18:29:48.810 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - [configure,110] - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-12-11 18:29:49.465 [main] INFO  o.a.c.h.Http11NioProtocol - [log,168] - Starting ProtocolHandler ["http-nio-18080"]
+2026-12-11 18:29:49.487 [main] INFO  o.s.b.w.e.t.TomcatWebServer - [start,243] - Tomcat started on port 18080 (http) with context path '/'
+2026-12-11 18:29:49.494 [main] INFO  c.f.s.SpringbootApplication - [logStarted,59] - Started SpringbootApplication in 3.581 seconds (process running for 4.145)
+2026-12-11 18:30:12.280 [http-nio-18080-exec-1] INFO  o.a.c.c.C.[.[.[/] - [log,168] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-11 18:30:12.280 [http-nio-18080-exec-1] INFO  o.s.w.s.DispatcherServlet - [initServletBean,532] - Initializing Servlet 'dispatcherServlet'
+2026-12-11 18:30:12.281 [http-nio-18080-exec-1] INFO  o.s.w.s.DispatcherServlet - [initServletBean,554] - Completed initialization in 1 ms
+2026-12-11 20:34:46.718 [main] INFO  c.f.s.SpringbootApplication - [logStarting,53] - Starting SpringbootApplication v0.0.1-SNAPSHOT using Java 21.0.10 with PID 24436 (E:\workSpace\wms\springboot\target\springboot-0.0.1-SNAPSHOT.jar started by lenovo in E:\workSpace\wms\springboot)
+2026-12-11 20:34:46.720 [main] INFO  c.f.s.SpringbootApplication - [logStartupProfileInfo,652] - No active profile set, falling back to 1 default profile: "default"
+2026-12-11 20:34:48.065 [main] INFO  o.s.b.w.e.t.TomcatWebServer - [initialize,111] - Tomcat initialized with port 18080 (http)
+2026-12-11 20:34:48.090 [main] INFO  o.a.c.h.Http11NioProtocol - [log,168] - Initializing ProtocolHandler ["http-nio-18080"]
+2026-12-11 20:34:48.092 [main] INFO  o.a.c.c.StandardService - [log,168] - Starting service [Tomcat]
+2026-12-11 20:34:48.093 [main] INFO  o.a.c.c.StandardEngine - [log,168] - Starting Servlet engine: [Apache Tomcat/10.1.55]
+2026-12-11 20:34:48.132 [main] INFO  o.a.c.c.C.[.[.[/] - [log,168] - Initializing Spring embedded WebApplicationContext
+2026-12-11 20:34:48.133 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - [prepareWebApplicationContext,301] - Root WebApplicationContext: initialization completed in 1369 ms
+2026-12-11 20:34:48.406 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - [dataSource,68] - Init DruidDataSource
+2026-12-11 20:34:48.594 [main] INFO  c.a.d.p.DruidDataSource - [init,865] - {dataSource-1} inited
+2026-12-11 20:34:49.300 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - [configure,110] - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-12-11 20:34:49.970 [main] INFO  o.a.c.h.Http11NioProtocol - [log,168] - Starting ProtocolHandler ["http-nio-18080"]
+2026-12-11 20:34:49.988 [main] INFO  o.s.b.w.e.t.TomcatWebServer - [start,243] - Tomcat started on port 18080 (http) with context path '/'
+2026-12-11 20:34:49.996 [main] INFO  c.f.s.SpringbootApplication - [logStarted,59] - Started SpringbootApplication in 3.666 seconds (process running for 4.232)
+2026-12-11 20:35:12.544 [http-nio-18080-exec-1] INFO  o.a.c.c.C.[.[.[/] - [log,168] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-11 20:35:12.545 [http-nio-18080-exec-1] INFO  o.s.w.s.DispatcherServlet - [initServletBean,532] - Initializing Servlet 'dispatcherServlet'
+2026-12-11 20:35:12.545 [http-nio-18080-exec-1] INFO  o.s.w.s.DispatcherServlet - [initServletBean,554] - Completed initialization in 0 ms

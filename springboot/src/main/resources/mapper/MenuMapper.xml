@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.fast.system.mapper.MenuMapper">
+
+    <resultMap id="BaseResultMap" type="com.fast.system.model.entity.Menu">
+        <id property="menuId" column="menu_id"/>
+        <result property="menuName" column="menu_name"/>
+        <result property="parentId" column="parent_id"/>
+        <result property="menuSort" column="menu_sort"/>
+        <result property="path" column="path"/>
+        <result property="component" column="component"/>
+        <result property="icon" column="icon"/>
+        <result property="menuType" column="menu_type"/>
+        <result property="createTime" column="create_time"/>
+        <result property="updateTime" column="update_time"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        menu_id, menu_name, parent_id, menu_sort, path, component, icon, menu_type, create_time,
+        update_time
+    </sql>
+
+    <!--
+        三表联查：菜单 ← role_menu ← user_role，按用户ID筛出有权限的菜单。
+        说明：
+        1. 方法参数用了 @Param("menu") / @Param("userId")，这里取 #{menu.menuName}、#{userId}；
+        2. resultMap 用上面定义的 BaseResultMap（不要写 MenuResult，没有这个 id）；
+        3. startPage() 之后调用同样会被 PageHelper 改写分页（自动生成 count 语句）；
+        4. 条件写在 where 里会让 left join 退化成 inner join（没角色的用户查不到任何菜单），
+           如果希望"没角色也返回空列表而不是查不到行"，可把 ur.user_id 条件挪到 on 上。
+    -->
+    <select id="selectMenuListByUserId" resultMap="BaseResultMap">
+        select distinct m.menu_id, m.menu_name, m.parent_id, m.menu_sort, m.path, m.component,
+               m.menu_type, m.icon, m.create_time
+        from menu m
+        left join role_menu rm on m.menu_id = rm.menu_id
+        left join user_role ur on rm.role_id = ur.role_id
+        <where>
+            <if test="userId != null">
+                and ur.user_id = #{userId}
+            </if>
+            <if test="menu != null and menu.menuName != null and menu.menuName != ''">
+                and m.menu_name like concat('%', #{menu.menuName}, '%')
+            </if>
+        </where>
+        order by m.menu_sort
+    </select>
+</mapper>

@@ -1,0 +1,38 @@
+11:54:00.248 [main] INFO  c.f.s.SpringbootApplication - [logStarting,53] - Starting SpringbootApplication v0.0.1-SNAPSHOT using Java 21.0.10 with PID 30008 (E:\workSpace\wms\springboot\target\springboot-0.0.1-SNAPSHOT.jar started by lenovo in E:\workSpace\wms\springboot)
+11:54:00.252 [main] INFO  c.f.s.SpringbootApplication - [logStartupProfileInfo,652] - No active profile set, falling back to 1 default profile: "default"
+11:54:01.295 [main] INFO  o.s.b.w.e.t.TomcatWebServer - [initialize,111] - Tomcat initialized with port 8080 (http)
+11:54:01.305 [main] INFO  o.a.c.h.Http11NioProtocol - [log,168] - Initializing ProtocolHandler ["http-nio-8080"]
+11:54:01.307 [main] INFO  o.a.c.c.StandardService - [log,168] - Starting service [Tomcat]
+11:54:01.308 [main] INFO  o.a.c.c.StandardEngine - [log,168] - Starting Servlet engine: [Apache Tomcat/10.1.55]
+11:54:01.334 [main] INFO  o.a.c.c.C.[.[.[/] - [log,168] - Initializing Spring embedded WebApplicationContext
+11:54:01.334 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - [prepareWebApplicationContext,301] - Root WebApplicationContext: initialization completed in 1045 ms
+11:54:01.663 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - [dataSource,68] - Init DruidDataSource
+11:54:01.870 [main] INFO  c.a.d.p.DruidDataSource - [init,865] - {dataSource-1} inited
+11:54:02.134 [main] INFO  o.a.c.h.Http11NioProtocol - [log,168] - Starting ProtocolHandler ["http-nio-8080"]
+11:54:02.163 [main] INFO  o.s.b.w.e.t.TomcatWebServer - [start,243] - Tomcat started on port 8080 (http) with context path '/'
+11:54:02.201 [main] INFO  c.f.s.SpringbootApplication - [logStarted,59] - Started SpringbootApplication in 2.343 seconds (process running for 2.949)
+11:54:33.239 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[.[.[/] - [log,168] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+11:54:33.239 [http-nio-8080-exec-1] INFO  o.s.w.s.DispatcherServlet - [initServletBean,532] - Initializing Servlet 'dispatcherServlet'
+11:54:33.240 [http-nio-8080-exec-1] INFO  o.s.w.s.DispatcherServlet - [initServletBean,554] - Completed initialization in 1 ms
+11:55:22.245 [main] INFO  c.f.s.SpringbootApplication - [logStarting,53] - Starting SpringbootApplication v0.0.1-SNAPSHOT using Java 21.0.10 with PID 27148 (E:\workSpace\wms\springboot\target\springboot-0.0.1-SNAPSHOT.jar started by lenovo in E:\workSpace\wms\springboot)
+11:55:22.247 [main] INFO  c.f.s.SpringbootApplication - [logStartupProfileInfo,652] - No active profile set, falling back to 1 default profile: "default"
+11:55:23.284 [main] INFO  o.a.c.h.Http11NioProtocol - [log,168] - Initializing ProtocolHandler ["http-nio-8080"]
+11:55:23.285 [main] INFO  o.a.c.c.StandardService - [log,168] - Starting service [Tomcat]
+11:55:23.286 [main] INFO  o.a.c.c.StandardEngine - [log,168] - Starting Servlet engine: [Apache Tomcat/10.1.55]
+11:55:23.316 [main] INFO  o.a.c.c.C.[.[.[/] - [log,168] - Initializing Spring embedded WebApplicationContext
+11:55:23.616 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - [dataSource,68] - Init DruidDataSource
+11:55:23.772 [main] INFO  c.a.d.p.DruidDataSource - [init,865] - {dataSource-1} inited
+11:55:24.096 [main] INFO  o.a.c.h.Http11NioProtocol - [log,168] - Starting ProtocolHandler ["http-nio-8080"]
+11:55:24.132 [main] INFO  c.f.s.SpringbootApplication - [logStarted,59] - Started SpringbootApplication in 2.253 seconds (process running for 2.859)
+11:55:45.051 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[.[.[/] - [log,168] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+17:39:59.846 [main] INFO  c.f.s.SpringbootApplication - [logStarting,53] - Starting SpringbootApplication v0.0.1-SNAPSHOT using Java 21.0.10 with PID 27220 (E:\workSpace\wms\springboot\target\springboot-0.0.1-SNAPSHOT.jar started by lenovo in E:\workSpace\wms\springboot)
+17:39:59.848 [main] INFO  c.f.s.SpringbootApplication - [logStartupProfileInfo,652] - No active profile set, falling back to 1 default profile: "default"
+17:40:01.113 [main] INFO  o.a.c.h.Http11NioProtocol - [log,168] - Initializing ProtocolHandler ["http-nio-18080"]
+17:40:01.115 [main] INFO  o.a.c.c.StandardService - [log,168] - Starting service [Tomcat]
+17:40:01.115 [main] INFO  o.a.c.c.StandardEngine - [log,168] - Starting Servlet engine: [Apache Tomcat/10.1.55]
+17:40:01.147 [main] INFO  o.a.c.c.C.[.[.[/] - [log,168] - Initializing Spring embedded WebApplicationContext
+17:40:01.306 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - [dataSource,68] - Init DruidDataSource
+17:40:01.491 [main] INFO  c.a.d.p.DruidDataSource - [init,865] - {dataSource-1} inited
+17:40:02.544 [main] INFO  o.a.c.h.Http11NioProtocol - [log,168] - Starting ProtocolHandler ["http-nio-18080"]
+17:40:02.569 [main] INFO  c.f.s.SpringbootApplication - [logStarted,59] - Started SpringbootApplication in 3.119 seconds (process running for 3.717)
+17:40:26.764 [http-nio-18080-exec-1] INFO  o.a.c.c.C.[.[.[/] - [log,168] - Initializing Spring DispatcherServlet 'dispatcherServlet'

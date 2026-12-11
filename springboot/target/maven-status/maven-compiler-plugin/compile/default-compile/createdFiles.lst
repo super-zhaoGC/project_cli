@@ -1,0 +1,11 @@
+com\fast\system\controller\BaseController.class
+com\fast\system\SpringbootApplication.class
+com\fast\system\controller\IndexController.class
+com\fast\system\utils\PasswordUtils.class
+com\fast\system\config\MyMetaObjectHandler.class
+com\fast\system\model\vo\RouterVo.class
+com\fast\system\config\ApplicationConfig.class
+com\fast\system\config\ResourcesConfig.class
+com\fast\system\controller\ProfileController.class
+com\fast\system\model\vo\MetaVo.class
+com\fast\system\config\fastConfig.class
